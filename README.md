@@ -1,6 +1,6 @@
-# SC3010
+# Ransomware and SQL Injection Demo - SC3010
 
-SC3010 Computer Security at Nanyang Technological University (AY2025-2026 Semester 2).
+Ransomware and SQL Injection Demo. SC3010 Computer Security at Nanyang Technological University (NTU) Singapore, AY2025-2026 Semester 2
 
 ## Projects in this repository
 
